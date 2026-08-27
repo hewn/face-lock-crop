@@ -1,0 +1,6 @@
+.DS_Store
+__pycache__/
+.venv/
+_work/
+*.onnx
+裁剪输出*/
